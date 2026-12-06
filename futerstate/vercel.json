@@ -1,0 +1,4 @@
+{
+  "redirects": [{ "source": "/", "destination": "/ny/haha", "permanent": false }],
+  "rewrites": [{ "source": "/ny/:path*", "destination": "/index.html" }]
+}
